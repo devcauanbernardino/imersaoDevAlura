@@ -1,0 +1,308 @@
+[
+  {
+    "nome": "TypeScript",
+    "descricao": "Superset tipado estaticamente de JavaScript que compila para JS puro, melhorando a manutenibilidade de grandes códigos.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Frontend",
+      "Backend",
+      "Tipagem Estática",
+      "Compilador"
+    ]
+  },
+  {
+    "nome": "React",
+    "descricao": "Biblioteca declarativa e eficiente para a construção de interfaces de usuário baseadas em componentes.",
+    "data_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "Frontend",
+      "Biblioteca",
+      "UI/UX",
+      "Componentes"
+    ]
+  },
+  {
+    "nome": "Go",
+    "descricao": "Linguagem de programação compilada, simples e rápida, desenvolvida pelo Google, ideal para sistemas de backend e concorrência.",
+    "data_criacao": "2009",
+    "link": "https://golang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Backend",
+      "Concorrência",
+      "Sistemas"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna e pragmática, compatível com a JVM, popular para desenvolvimento Android e backend.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "JVM",
+      "Backend",
+      "Android"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma de conteinerização que empacota aplicações e suas dependências em contêineres leves e portáteis.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "DevOps",
+      "Contêineres",
+      "Virtualização",
+      "Ferramenta",
+      "Infraestrutura"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema de orquestração de contêineres open-source para automatizar a implantação, escalonamento e gerenciamento de aplicações.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "Orquestração",
+      "DevOps",
+      "Cloud",
+      "Microsserviços"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Poderoso sistema de banco de dados objeto-relacional open-source, conhecido por sua robustez e conformidade com padrões SQL.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "Banco de Dados",
+      "SQL",
+      "Open Source",
+      "Persistência"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, oferecendo alta disponibilidade e escalabilidade horizontal para dados não estruturados.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "Banco de Dados",
+      "NoSQL",
+      "Documentos",
+      "Escalabilidade"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Estrutura de armazenamento de dados em memória, usada como cache, banco de dados e broker de mensagens (Key-Value).",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "Banco de Dados",
+      "Cache",
+      "Estrutura de Dados",
+      "Key-Value",
+      "Performance"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura de forma declarativa.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "IaC",
+      "DevOps",
+      "Cloud Computing",
+      "Gerenciamento de Infraestrutura"
+    ]
+  },
+  {
+    "nome": "AWS",
+    "descricao": "Amazon Web Services, uma plataforma de computação em nuvem abrangente e amplamente utilizada com serviços variados.",
+    "data_criacao": "2006",
+    "link": "https://aws.amazon.com/",
+    "tags": [
+      "Cloud Computing",
+      "IaaS",
+      "PaaS",
+      "Serviços Web"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Framework front-end robusto, mantido pelo Google, para construção de Single Page Applications (SPAs) em larga escala.",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "SPA",
+      "TypeScript"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Extensão do framework Spring que simplifica a configuração e o desenvolvimento de aplicações stand-alone em Java.",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "Framework",
+      "Backend",
+      "Java",
+      "Microsserviços"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação desenvolvida pela Apple para iOS, macOS e tvOS, focada em segurança e velocidade.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Mobile",
+      "Apple",
+      "Desenvolvimento Nativo"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação focada em segurança e desempenho, garantindo segurança de memória sem garbage collector.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "Linguagem de Programação",
+      "Sistemas",
+      "Segurança",
+      "Compilada"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework de React para produção que oferece renderização híbrida (SSR e Estático) e otimização de performance.",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "Server Side Rendering",
+      "Full-Stack",
+      "React"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Compilador front-end que transforma componentes declarativos em código Vanilla JS eficiente durante o build.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "Compilador",
+      "Performance"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta e tempo de execução do lado do servidor para APIs, permitindo requests de dados mais eficientes.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "API",
+      "Backend",
+      "Linguagem de Consulta",
+      "Dados",
+      "Facebook"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming distribuída de alta vazão, usada para construir pipelines de dados em tempo real e microsserviços.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "Streaming de Dados",
+      "Mensageria",
+      "Big Data",
+      "Broker",
+      "Distributed Systems"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descricao": "Servidor de automação open-source que auxilia na implementação de processos de Continuous Integration e Continuous Delivery (CI/CD).",
+    "data_criacao": "2011",
+    "link": "https://www.jenkins.io/",
+    "tags": [
+      "CI/CD",
+      "DevOps",
+      "Automação",
+      "Ferramenta"
+    ]
+  },
+  {
+    "nome": "GitHub Actions",
+    "descricao": "Plataforma de CI/CD integrada ao GitHub para automatizar fluxos de trabalho de desenvolvimento diretamente no repositório.",
+    "data_criacao": "2018",
+    "link": "https://github.com/features/actions",
+    "tags": [
+      "CI/CD",
+      "DevOps",
+      "Automação",
+      "Git"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Ambiente de execução open-source e multi-plataforma que permite executar código JavaScript no lado do servidor.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "Runtime",
+      "Backend",
+      "Event-Driven",
+      "Escalabilidade"
+    ]
+  },
+  {
+    "nome": ".NET Core",
+    "descricao": "Framework modular e cross-platform da Microsoft para desenvolvimento de aplicações web e microsserviços.",
+    "data_criacao": "2016",
+    "link": "https://dotnet.microsoft.com/",
+    "tags": [
+      "Framework",
+      "Backend",
+      "Cross-Platform",
+      "Microsoft"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário e Single Page Applications, conhecido por sua facilidade de aprendizado.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "Framework",
+      "Frontend",
+      "SPA",
+      "Desenvolvimento Web"
+    ]
+  },
+  {
+    "nome": "Django",
+    "descricao": "Framework web de alto nível, baseado em Python, que incentiva o desenvolvimento rápido e limpo de aplicações robustas.",
+    "data_criacao": "2005",
+    "link": "https://www.djangoproject.com/",
+    "tags": [
+      "Framework",
+      "Backend",
+      "ORM",
+      "Desenvolvimento Web"
+    ]
+  }
+]
